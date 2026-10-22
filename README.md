@@ -21,7 +21,7 @@ Agency names are where the work was done. They are not endorsements.
 
 Now: CEO and Chief AI Architect, Seven Sky Consulting.
 
-M.S. in Operations Research, North Carolina State University.
+Graduate study in Operations Research, North Carolina State University.
 
 ## Projects
 
