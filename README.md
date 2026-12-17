@@ -24,8 +24,20 @@ Now: CEO and Chief AI Architect, Seven Sky Consulting.
 
 M.S. in Operations Research, North Carolina State University.
 
-## Projects
+## Public code
 
-**[local-document-tooling](https://github.com/mohamedchizari/local-document-tooling)**
+| Repository | What it does |
+| --- | --- |
+| [seedeep-counter](https://github.com/mohamedchizari/seedeep-counter) | Counts people and vehicles in video, in the browser or offline in Python: how many are in view and how many cross a line. The browser version also counts entries to a zone. Runs on your own device. |
+| [data-to-social](https://github.com/seven-sky-consulting/data-to-social) | Answers a question from public data: a count with its rules and code published, a picture and a short film. The build stops when a number in the text is not in the analysis or the story's list of sourced numbers. |
+| [job-sweep](https://github.com/mohamedchizari/job-sweep) | Reads open roles from employers' own applicant tracking systems and drops those whose published pay, place or clearance wording rules them out. A missing pay range does not rule a role out. Read-only. |
+| [aws-build-kits](https://github.com/mohamedchizari/aws-build-kits) | Three small AWS builds (a GPU endpoint, a RAG evaluation, an agent), each with its own teardown, plus a shared audit of what is still billing. Tested offline only; never run against AWS. |
+| [local-document-tooling](https://github.com/mohamedchizari/local-document-tooling) | Command-line tools for a large archive of PDFs, scanned paper and Apple Mail on a Mac: text extraction, OCR, redaction checks, PDF forms. |
 
-Command-line tools for large document archives of PDFs, scanned paper and Apple Mail on a Mac: text extraction, OCR, redaction checks, PDF forms. The document and mail tools run locally.
+## Live, built at Seven Sky
+
+- [seedeep.ai](https://seedeep.ai): finds and counts people and things in video, in your browser.
+- [makeupme.ai](https://makeupme.ai): a mirror that tries hair and lip colors on you, in your browser.
+- [publicspheretech.com](https://publicspheretech.com): public-sector AI, counted from the public record, with the data files.
+- [sharpartisan.com](https://www.sharpartisan.com): a proof-of-claim review tool for law firms, in the browser.
+- [davazdah.com](https://davazdah.com): four small games about the number twelve for children aged 5 to 8, in English and Persian.
