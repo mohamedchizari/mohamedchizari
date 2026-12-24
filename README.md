@@ -34,6 +34,13 @@ M.S. in Operations Research, North Carolina State University.
 | [aws-build-kits](https://github.com/mohamedchizari/aws-build-kits) | Three small AWS builds (a GPU endpoint, a RAG evaluation, an agent), each with its own teardown, plus a shared audit of what is still billing. Tested offline only; never run against AWS. |
 | [local-document-tooling](https://github.com/mohamedchizari/local-document-tooling) | Command-line tools for a large archive of PDFs, scanned paper and Apple Mail on a Mac: text extraction, OCR, redaction checks, PDF forms. |
 
+## Budget explorers
+
+Ten years of each agency's money, fiscal 2017 to 2026. Every amount in the charts and tables is copied or summed from USAspending's public data; the notes cite other official records. My own projects, not work done for the Census Bureau or DHS.
+
+- [Census Bureau](https://chizari.me/demos/census-budget-explorer/): the climb to the 2020 Census, where 2030 stands, what the money buys and who the Bureau buys from.
+- [Department of Homeland Security](https://chizari.me/demos/dhs-budget-explorer/): by component, by federal account and by what it buys, with notes on why 2025 and 2026 jump.
+
 ## Live, built at Seven Sky
 
 - [seedeep.ai](https://seedeep.ai): finds and counts people and things in video, in your browser.
